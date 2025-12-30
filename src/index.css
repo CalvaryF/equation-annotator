@@ -1,0 +1,23 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+#root {
+  height: 100%;
+}
+
+.font-mono {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* Smooth transitions for hover dimming */
+.katex-html [class*="hl-"] {
+  transition: opacity 150ms ease-out, box-shadow 150ms ease-out;
+}

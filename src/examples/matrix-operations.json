@@ -1,0 +1,43 @@
+{
+  "name": "Matrix Operations",
+  "cells": [
+    {
+      "id": "1",
+      "title": "2x2 Matrix",
+      "latex": "A = \\begin{pmatrix} \\hlred{a} & \\hlblue{b} \\\\ \\hlgreen{c} & \\hlorange{d} \\end{pmatrix}",
+      "labels": [
+        { "id": "1", "title": "Top-left", "description": "Element at position (1,1)", "color": "red" },
+        { "id": "2", "title": "Top-right", "description": "Element at position (1,2)", "color": "blue" },
+        { "id": "3", "title": "Bottom-left", "description": "Element at position (2,1)", "color": "green" },
+        { "id": "4", "title": "Bottom-right", "description": "Element at position (2,2)", "color": "orange" }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Determinant",
+      "latex": "\\det(A) = \\hlpurple{ad} - \\hlcyan{bc}",
+      "labels": [
+        { "id": "1", "title": "Main Diagonal", "description": "Product of elements on the main diagonal.", "color": "purple" },
+        { "id": "2", "title": "Anti-Diagonal", "description": "Product of elements on the anti-diagonal.", "color": "cyan" }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Matrix-Vector Product",
+      "latex": "A\\vec{v} = \\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix} \\begin{pmatrix} \\hlred{x} \\\\ \\hlblue{y} \\end{pmatrix}",
+      "labels": [
+        { "id": "1", "title": "First Component", "description": "The x component of the input vector.", "color": "red" },
+        { "id": "2", "title": "Second Component", "description": "The y component of the input vector.", "color": "blue" }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Result",
+      "latex": "= \\begin{pmatrix} a\\hlred{x} + b\\hlblue{y} \\\\ c\\hlred{x} + d\\hlblue{y} \\end{pmatrix}",
+      "labels": [
+        { "id": "1", "title": "x terms", "description": "Contributions from the x component.", "color": "red" },
+        { "id": "2", "title": "y terms", "description": "Contributions from the y component.", "color": "blue" }
+      ]
+    }
+  ]
+}

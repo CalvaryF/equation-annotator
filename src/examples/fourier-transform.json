@@ -1,0 +1,15 @@
+{
+  "name": "Fourier Transform",
+  "cells": [
+    {
+      "id": "1",
+      "latex": "X_k = \\hlblue{\\frac{1}{N}} \\sum_{n=0}^{N-1} \\hlgreen{x_n} \\hlpurple{e^i}^{\\hlorange{2\\pi k \\frac{n}{N}}}",
+      "labels": [
+        { "id": "1", "title": "Normalization", "description": "Divides by N to compute the average, ensuring the transform is properly scaled.", "color": "blue" },
+        { "id": "2", "title": "Input Signal", "description": "The discrete samples of the original time-domain signal.", "color": "green" },
+        { "id": "3", "title": "Complex Exponential", "description": "Euler's formula basis for rotation in the complex plane.", "color": "purple" },
+        { "id": "4", "title": "Frequency Term", "description": "Determines the frequency bin k being analyzed, with n/N representing the sample position.", "color": "orange" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "name": "Singular Value Decomposition",
+  "cells": [
+    {
+      "id": "1",
+      "title": "SVD Decomposition",
+      "caption": "Every matrix can be factored into three matrices with special properties.",
+      "latex": "\\hlred{A} = \\hlblue{U} \\hlpurple{\\Sigma} \\hlorange{V^T}",
+      "labels": [
+        { "id": "1", "title": "Original Matrix", "description": "The m×n matrix being decomposed.", "color": "red" },
+        { "id": "2", "title": "Left Singular Vectors", "description": "m×m orthogonal matrix. Columns are eigenvectors of AAᵀ.", "color": "blue" },
+        { "id": "3", "title": "Singular Values", "description": "m×n diagonal matrix with non-negative values in descending order.", "color": "purple" },
+        { "id": "4", "title": "Right Singular Vectors", "description": "n×n orthogonal matrix. Rows are eigenvectors of AᵀA.", "color": "orange" }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Matrix Dimensions",
+      "caption": "The dimensions of each factor matrix in the decomposition.",
+      "latex": "\\hlred{A}_{m \\times n} = \\hlblue{U}_{m \\times m} \\hlpurple{\\Sigma}_{m \\times n} \\hlorange{V^T}_{n \\times n}",
+      "labels": [
+        { "id": "1", "title": "A", "description": "Input matrix of size m×n.", "color": "red" },
+        { "id": "2", "title": "U", "description": "Square matrix of size m×m.", "color": "blue" },
+        { "id": "3", "title": "Σ", "description": "Rectangular diagonal matrix m×n.", "color": "purple" },
+        { "id": "4", "title": "Vᵀ", "description": "Square matrix of size n×n.", "color": "orange" }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Sigma Matrix Structure",
+      "caption": "The singular values are arranged on the diagonal in descending order.",
+      "latex": "\\Sigma = \\begin{pmatrix} \\hlred{\\sigma_1} & 0 & \\cdots & 0 \\\\ 0 & \\hlred{\\sigma_2} & \\cdots & 0 \\\\ \\vdots & \\vdots & \\hlred{\\ddots} & \\vdots \\\\ 0 & 0 & \\cdots & \\hlred{\\sigma_r} \\end{pmatrix}",
+      "labels": [
+        { "id": "1", "title": "Singular Values", "description": "σ₁ ≥ σ₂ ≥ ... ≥ σᵣ > 0, where r is the rank of A.", "color": "red" }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Orthogonality Properties",
+      "caption": "Both U and V are orthogonal matrices, meaning their transposes equal their inverses.",
+      "latex": "\\hlblue{U^T U} = \\hlgreen{I_m} \\quad \\text{and} \\quad \\hlorange{V^T V} = \\hlgreen{I_n}",
+      "labels": [
+        { "id": "1", "title": "U Orthogonality", "description": "U's columns are orthonormal.", "color": "blue" },
+        { "id": "2", "title": "Identity", "description": "The result is an identity matrix.", "color": "green" },
+        { "id": "3", "title": "V Orthogonality", "description": "V's columns are orthonormal.", "color": "orange" }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Low-Rank Approximation",
+      "caption": "Truncating to k terms gives the best rank-k approximation (Eckart-Young theorem).",
+      "latex": "A_k = \\sum_{i=1}^{\\hlcyan{k}} \\hlpurple{\\sigma_i} \\hlblue{u_i} \\hlorange{v_i^T}",
+      "labels": [
+        { "id": "1", "title": "Truncation Rank", "description": "Number of singular values to keep (k ≤ r).", "color": "cyan" },
+        { "id": "2", "title": "Singular Value", "description": "Weight for each component.", "color": "purple" },
+        { "id": "3", "title": "Left Vector", "description": "i-th column of U.", "color": "blue" },
+        { "id": "4", "title": "Right Vector", "description": "i-th row of Vᵀ (outer product).", "color": "orange" }
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Frobenius Norm Error",
+      "caption": "The approximation error equals the root sum of squares of discarded singular values.",
+      "latex": "\\| \\hlred{A} - \\hlgreen{A_k} \\|_F = \\sqrt{\\sum_{i=k+1}^{r} \\hlpurple{\\sigma_i^2}}",
+      "labels": [
+        { "id": "1", "title": "Original", "description": "The full-rank original matrix.", "color": "red" },
+        { "id": "2", "title": "Approximation", "description": "The rank-k approximation.", "color": "green" },
+        { "id": "3", "title": "Discarded Values", "description": "Sum of squared singular values not included.", "color": "purple" }
+      ]
+    }
+  ]
+}

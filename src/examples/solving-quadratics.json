@@ -1,0 +1,47 @@
+{
+  "name": "Solving Quadratics",
+  "cells": [
+    {
+      "id": "1",
+      "title": "Standard Form",
+      "latex": "\\hlblue{ax^2} + \\hlgreen{bx} + \\hlorange{c} = 0",
+      "labels": [
+        { "id": "1", "title": "Quadratic Term", "description": "The x squared term with coefficient a.", "color": "blue" },
+        { "id": "2", "title": "Linear Term", "description": "The x term with coefficient b.", "color": "green" },
+        { "id": "3", "title": "Constant", "description": "The constant term c.", "color": "orange" }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Quadratic Formula",
+      "latex": "x = \\frac{-b \\pm \\sqrt{\\hlpurple{b^2 - 4ac}}}{2a}",
+      "labels": [
+        { "id": "1", "title": "Discriminant", "description": "Determines the number and type of solutions.", "color": "purple" }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Simplified Form",
+      "latex": "x = \\frac{-b \\pm \\sqrt{\\Delta}}{2a}",
+      "labels": []
+    },
+    {
+      "id": "4",
+      "title": "Discriminant Definition",
+      "latex": "\\Delta = b^2 - 4ac",
+      "labels": []
+    },
+    {
+      "id": "5",
+      "title": "First Root",
+      "latex": "x_1 = \\frac{-b + \\sqrt{\\Delta}}{2a}",
+      "labels": []
+    },
+    {
+      "id": "6",
+      "title": "Second Root",
+      "latex": "x_2 = \\frac{-b - \\sqrt{\\Delta}}{2a}",
+      "labels": []
+    }
+  ]
+}
